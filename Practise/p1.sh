@@ -58,7 +58,7 @@ comment
 
 
 
-#for and while loop
+#for and loop
 << task
 1 is name
 2 is starting range
